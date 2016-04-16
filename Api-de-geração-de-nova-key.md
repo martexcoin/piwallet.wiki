@@ -2,7 +2,7 @@ Retorna dados JSON para contabilizar usuários.
 
 URL
 
-/api_keyreset.php?user=usuariodawallet&pass=**senhadawalletemmd5**
+/api_keyreset.php?user=usuariodawallet&pass=**senhadawalletemmd5** (Se você não colocar sua senha em MD5 o servidor vai gerar um randoun e não vai gravar no mysql)[ou seja, não serve de nada].
 
 Metodo:
 
