@@ -12,4 +12,4 @@ Parametros URL
 
 Success Response:
 
-Code: 200 Content: {"id":"89324","username":"admin","balance":"0","newaddress":"jfkdlsafjkdauiroewnmdgfdsgfsdlkj"}Key Trocada Automaticamente
+`Code: 200 Content: {"id":"89324","username":"admin","balance":"0","newaddress":"jfkdlsafjkdauiroewnmdgfdsgfsdlkj"}Key Trocada Automaticamente`
