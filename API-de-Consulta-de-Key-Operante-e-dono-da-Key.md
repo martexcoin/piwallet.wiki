@@ -1,5 +1,5 @@
 Retorna dados JSON para contabilizar usuários.
-A sua chave API é o mesmo que o seu Google Authenticator secreto. Você deve habilitar autenticação de dois fatores para usar API.
+**Para obter a sua Key use a Api de geração de key!**
 
 URL
 
